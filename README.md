@@ -15,12 +15,12 @@
 
 **KITSU Esports** — российская киберспортивная организация по Counter-Strike 2, основанная 20 сентября 2026 года.
 - **Ростер CS2**:
-  - 💥 `y9ko` — Entry Fragger (Энтри-фрагер)
   - 🧠 `hays0n` — In-Game Leader (Капитан / Игровой лидер)
-  - 🎯 `st1n3x` — Support (Саппорт)
-  - 🛡️ `qyurix` — Anchor (Опорник)
+  - ⭐ `Tw1ntle` — Star (Стар-игрок)
+  - 🛡️ `Shavrizy` — Anchor (Опорник)
   - ⚡ `Famlikus` — AWPer (AWP-снайпер)
-  - 🔄 `a1eks` — Substitute (Запасной игрок)
+  - 🔫 `Yaderiya` — Rifler (Райфлер)
+  - 🔄 `m0rb1e` — Substitute (Замена)
 - **Матчи и расписание**: динамический трекер предстоящих и завершённых игр с определением времени по МСК.
 - **Новости**: оперативная лента анонсов, трансферов и турниров.
 - **Пресс-кит (Press Kit)**: фирменная символика, экспорт векторных (SVG) и растровых (PNG 1800px) логотипов, интерактивная палитра цветов в 1 клик (`#FF4A1C`, `#000000`, `#131313`, `#FFFFFF`).
@@ -34,7 +34,7 @@
 
 1. **Разметка Schema.org JSON-LD (Knowledge Graph)**:
    - Внедрена семантическая сущность `["SportsTeam", "Organization"]`.
-   - Описаны состав игроков (`athlete`), их роли (IGL, Entry, AWPer, Anchor, Support), дата основания команды (20 сентября 2026 г.) и спортивная дисциплина (`Counter-Strike 2`).
+     - Описаны состав игроков (`athlete`), их роли (IGL, Star, Anchor, AWPer, Rifler), дата основания команды (20 сентября 2026 г.) и спортивная дисциплина (`Counter-Strike 2`).
    - Связаны официальные социальные сети через `sameAs` (Telegram, VK, Steam, YouTube, GitHub), что необходимо Google для формирования официального блока знаний (Knowledge Panel).
 2. **Open Graph & Twitter Cards**:
    - Настроены превью сгенерированным баннером `og-image.png` (1200x630) для привлекательного отображения ссылок в Telegram, VK, Discord, Twitter и поисковиках.
@@ -102,8 +102,6 @@
 
 - **Официальный сайт**: [kitsuesports.space](https://kitsuesports.space)
 - **Telegram-канал**: [@kitsues](https://t.me/kitsues)
-- **VK**: [vk.com/kitsues](https://vk.com/kitsues)
 - **Email**: [kitsuesports@gmail.com](mailto:kitsuesports@gmail.com)
-- **Менеджер Telegram**: [@kitsuadmin](https://t.me/kitsuadmin)
 - **YouTube**: [@kitsu-esports](https://youtube.com/@kitsu-esports)
-- **Steam Community**: [steamcommunity.com/groups/kitsuesports](https://steamcommunity.com/groups/kitsuesports)
+
