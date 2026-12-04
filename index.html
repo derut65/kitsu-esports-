@@ -853,6 +853,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .shirts video.sc{position:relative;z-index:2;display:block;width:100%;height:auto;aspect-ratio:1400/712;object-fit:contain;opacity:1!important;visibility:visible!important;background:transparent}
 .shirts.video-ready .shirt-fallback{opacity:0}
 @media(prefers-reduced-motion:reduce){.shirts video.sc{opacity:1!important}}
+/* fix: на телефонах видео/фолбэк футболок съезжали влево (margin-left:-19% без width:138%) */
+@media(max-width:700px){.shirts video.sc{width:100%;max-width:100%;margin-left:0;object-fit:contain;object-position:center}.shirts .shirt-fallback{object-position:center}}
 </style>
 </head>
 <body>
