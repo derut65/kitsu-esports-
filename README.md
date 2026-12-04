@@ -39,7 +39,7 @@
 2. **Open Graph & Twitter Cards**:
    - Настроены превью сгенерированным баннером `og-image.png` (1200x630) для привлекательного отображения ссылок в Telegram, VK, Discord, Twitter и поисковиках.
 3. **Карта сайта (Sitemap) и Robots**:
-   - `sitemap.xml`: проиндексированы все разделы и языковые версии.
+   - `sitemap.xml`: главная страница и страницы всех игроков (`/players/<slug>`).
    - `robots.txt`: открыт доступ поисковым ботам, указан адрес sitemap и канонический хост `https://kitsuesports.space`.
 4. **Канонический URL**:
    - Указан `<link rel="canonical" href="https://kitsuesports.space/">`.
@@ -84,7 +84,9 @@
 ## 📂 Структура проекта
 
 ```text
-├── index.html        # Главный файл сайта с SEO-разметкой и CSP
+├── index.html        # Главный файл сайта (SPA) с SEO-разметкой
+├── players/          # Отдельные страницы игроков (/players/hayson и т.д.) с JSON-LD Person/ProfilePage
+├── assets/           # agent.gif — картинка на страницах игроков
 ├── vercel.json       # Конфигурация заголовков и кэширования для Vercel
 ├── sitemap.xml       # Карта сайта для Google и Yandex
 ├── robots.txt        # Инструкции для поисковых роботов
