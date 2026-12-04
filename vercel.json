@@ -48,6 +48,28 @@
           "value": "public, max-age=86400, stale-while-revalidate=43200"
         }
       ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.kitsuesports.space"
+        }
+      ],
+      "destination": "https://kitsuesports.space/:path*",
+      "permanent": true
     }
   ]
 }

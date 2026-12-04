@@ -1,109 +1,47 @@
-# 🦊 KITSU Esports — Official Website
+# KITSU Esports — Official Website
 
-[![Security Policy](https://img.shields.io/badge/Security-Policy-brightgreen.svg)](SECURITY.md)
-[![Game](https://img.shields.io/badge/Counter--Strike%202-Esports-FF4A1C.svg)](https://t.me/kitsues)
-[![Domain](https://img.shields.io/badge/Domain-kitsuesports.space-FF4A1C.svg)](https://kitsuesports.space/)
-[![Vercel](https://img.shields.io/badge/Deploy-Vercel-black.svg)](https://vercel.com/)
-[![Cloudflare](https://img.shields.io/badge/CDN-Cloudflare-F38020.svg)](https://cloudflare.com/)
+Официальный сайт киберспортивной организации **KITSU Esports** по Counter-Strike 2.
+Основной домен: https://kitsuesports.space/
 
-Официальный веб-сайт и бренд-портал киберспортивной организации **KITSU Esports** по Counter-Strike 2.  
-Домен проекта: [kitsuesports.space](https://kitsuesports.space/)
+## Текущий состав CS2
 
----
+- **HAYSON — Макс**: In-Game Leader (IGL), капитан.
+- **TW1NTLE — Костя**: Star.
+- **SHAVRIZY — Даня**: Anchor.
+- **FAMLIKUS — Степан**: AWPer.
+- **YADERIYA — Саня**: Rifler.
+- **MORB1E**: Substitute (имя публично не указано).
 
-## 🇷🇺 О проекте
+Профили игроков доступны по адресам `/players/<ник>`. Основной игровой ник используется как имя профиля, а предоставленное игроком имя добавлено как публичный альтернативный вариант. Полные фамилии не добавлялись, поскольку они не были предоставлены.
 
-**KITSU Esports** — российская киберспортивная организация по Counter-Strike 2, основанная 20 сентября 2026 года.
-- **Ростер CS2**:
-  - 🧠 `hays0n` — In-Game Leader (Капитан / Игровой лидер)
-  - ⭐ `Tw1ntle` — Star (Стар-игрок)
-  - 🛡️ `Shavrizy` — Anchor (Опорник)
-  - ⚡ `Famlikus` — AWPer (AWP-снайпер)
-  - 🔫 `Yaderiya` — Rifler (Райфлер)
-  - 🔄 `m0rb1e` — Substitute (Замена)
-- **Матчи и расписание**: динамический трекер предстоящих и завершённых игр с определением времени по МСК.
-- **Новости**: оперативная лента анонсов, трансферов и турниров.
-- **Пресс-кит (Press Kit)**: фирменная символика, экспорт векторных (SVG) и растровых (PNG 1800px) логотипов, интерактивная палитра цветов в 1 клик (`#FF4A1C`, `#000000`, `#131313`, `#FFFFFF`).
-- **Двуязычность**: мгновенное переключение RU / EN с сохранением выбора пользователя в `localStorage`.
+## SEO и индексация
 
----
+В проекте настроены: 
+- отдельные HTML-профили игроков с `ProfilePage`, `Person` и `BreadcrumbList` в JSON-LD;
+- сущность организации `KITSU Esports` и связи с профилями игроков;
+- canonical, Open Graph и Twitter Card метаданные;
+- `sitemap.xml` со страницами главной и игроков;
+- `robots.txt` с адресом карты сайта;
+- единый основной хост `https://kitsuesports.space`.
 
-## 🔍 Оптимизация для Google и поисковых систем (SEO)
+**Важно:** разметка и запрос переиндексации помогают поисковикам обнаруживать и понимать страницы, но не гарантируют конкретный сниппет, Knowledge Panel или дату обновления выдачи. После публикации отправьте sitemap в Google Search Console и Яндекс Вебмастер и запросите переобход изменённых URL.
 
-Портал подготовлен для моментального распознавания поисковыми роботами Google, Yandex и Bing как официальная киберспортивная организация:
+## Производительность
 
-1. **Разметка Schema.org JSON-LD (Knowledge Graph)**:
-   - Внедрена семантическая сущность `["SportsTeam", "Organization"]`.
-     - Описаны состав игроков (`athlete`), их роли (IGL, Star, Anchor, AWPer, Rifler), дата основания команды (20 сентября 2026 г.) и спортивная дисциплина (`Counter-Strike 2`).
-   - Связаны официальные социальные сети через `sameAs` (Telegram, VK, Steam, YouTube, GitHub), что необходимо Google для формирования официального блока знаний (Knowledge Panel).
-2. **Open Graph & Twitter Cards**:
-   - Настроены превью сгенерированным баннером `og-image.png` (1200x630) для привлекательного отображения ссылок в Telegram, VK, Discord, Twitter и поисковиках.
-3. **Карта сайта (Sitemap) и Robots**:
-   - `sitemap.xml`: главная страница и страницы всех игроков (`/players/<slug>`).
-   - `robots.txt`: открыт доступ поисковым ботам, указан адрес sitemap и канонический хост `https://kitsuesports.space`.
-4. **Канонический URL**:
-   - Указан `<link rel="canonical" href="https://kitsuesports.space/">`.
+Большие встроенные изображения и видео вынесены в `assets/` вместо хранения в виде Base64 внутри HTML/JavaScript. Это уменьшает размер `index.html`, позволяет браузеру отдельно кешировать медиафайлы и снижает объём повторной загрузки главной страницы. Для изображений используется асинхронное декодирование и отложенная загрузка; видео получают `preload="none"`. Статические ресурсы `/assets/` кешируются на длительный срок.
 
----
+## Публикация
 
-## 🛡️ Безопасность и заголовки (Security)
+1. Распакуйте архив в корень репозитория GitHub.
+2. Загрузите все файлы и папку `assets/`, не исключая новые `embedded-*` файлы.
+3. Создайте Deploy в Vercel.
+4. В Vercel добавьте `kitsuesports.space` и `www.kitsuesports.space`; основной адрес — без `www`.
+5. Убедитесь, что DNS обоих хостов настроен на Vercel. Редирект с `www` на основной домен задан в `vercel.json`.
+6. В Google Search Console и Яндекс Вебмастере отправьте `https://kitsuesports.space/sitemap.xml`.
 
-- **Content Security Policy (CSP)**: запрет внедрения посторонних скриптов, защита от XSS.
-- **Защита от кликджекинга**: заголовок `X-Frame-Options: DENY`, `frame-ancestors 'none'` и скрипт frame-busting.
-- **Защита от Reverse Tabnabbing**: атрибуты `rel="noopener noreferrer"` на всех внешних ссылках.
-- **HSTS & Permissions Policy**: принудительный HTTPS и отключение неиспользуемых браузерных API.
-- Подробности в файле [SECURITY.md](SECURITY.md).
+## Контакты
 
----
-
-## 🚀 Развёртывание: Vercel + Cloudflare
-
-### 1. Подключение к Vercel
-1. Перейдите на [vercel.com](https://vercel.com) и импортируйте репозиторий `derut65/kitsu-esports-`.
-2. Framework Preset: **Other** (чистый HTML/JS/CSS).
-3. Нажмите **Deploy**. Проект автоматически использует файл конфигурации `vercel.json`.
-
-### 2. Привязка домена `kitsuesports.space` в Cloudflare и Vercel
-1. В панели **Vercel** ➔ проект ➔ **Settings** ➔ **Domains**:
-   - Добавьте `kitsuesports.space` и `www.kitsuesports.space`.
-2. В панели **Cloudflare** ➔ DNS:
-   - Создайте запись **A**: `name: @`, `IPv4: 76.76.21.21`, Proxy status: **Proxied (оранжевое облако)**.
-   - Создайте запись **CNAME**: `name: www`, `Target: cname.vercel-dns.com` (или `@`), Proxy status: **Proxied**.
-3. В панели **Cloudflare** ➔ **SSL/TLS**:
-   - Установите режим шифрования: **Full (strict)** *(важно для предотвращения бесконечного редиректа!)*.
-
-### 3. Регистрация в Google Search Console
-1. Откройте [Google Search Console](https://search.google.com/search-console).
-2. Добавьте ресурс: домен `kitsuesports.space`.
-3. Подтвердите владение через DNS-запись TXT в Cloudflare (или HTML-тег).
-4. В разделе **Sitemaps (Файлы Sitemap)** отправьте: `https://kitsuesports.space/sitemap.xml`.
-5. Запросите индексирование главной страницы `https://kitsuesports.space/`.
-
----
-
-## 📂 Структура проекта
-
-```text
-├── index.html        # Главный файл сайта (SPA) с SEO-разметкой
-├── players/          # Отдельные страницы игроков (/players/hayson и т.д.) с JSON-LD Person/ProfilePage
-├── assets/           # agent.gif — картинка на страницах игроков
-├── vercel.json       # Конфигурация заголовков и кэширования для Vercel
-├── sitemap.xml       # Карта сайта для Google и Yandex
-├── robots.txt        # Инструкции для поисковых роботов
-├── logo.svg          # Официальный векторный логотип
-├── favicon.svg       # Иконка сайта (Favicon)
-├── og-image.png      # Баннер предпросмотра соцсетей (1200x630)
-├── SECURITY.md       # Политика безопасности
-├── README.md         # Документация проекта
-└── .gitignore        # Список исключений Git
-```
-
----
-
-## 🦊 Контакты / Contacts
-
-- **Официальный сайт**: [kitsuesports.space](https://kitsuesports.space)
-- **Telegram-канал**: [@kitsues](https://t.me/kitsues)
-- **Email**: [kitsuesports@gmail.com](mailto:kitsuesports@gmail.com)
-- **YouTube**: [@kitsu-esports](https://youtube.com/@kitsu-esports)
-
+- Сайт: https://kitsuesports.space/
+- Telegram: https://t.me/kitsues
+- Email: kitsuesports@gmail.com
+- YouTube: https://youtube.com/@kitsu-esports
