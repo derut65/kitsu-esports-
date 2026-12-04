@@ -844,15 +844,19 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .profile-socials .social-icon{width:44px;height:44px}
 
 
-/* Reliable home hero jersey video: keep the MP4 visible across desktop and mobile */
-.shirts{position:relative;aspect-ratio:1400/712;min-height:0;height:auto;overflow:hidden}
-.shirts .shirt-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:0;pointer-events:none;transition:opacity .25s ease}
-.shirts video.sc{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0!important;padding:0!important;aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important;opacity:1!important;visibility:visible!important;z-index:2!important;background:transparent!important;-webkit-mask-image:none!important;mask-image:none!important;transform:none!important;pointer-events:none}
+/* Static jersey fallback: remains visible if autoplay/video decoding is blocked */
+.shirts .shirt-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:0;pointer-events:none}
+.shirts video.sc{position:relative;z-index:1;background:transparent}
+/* Final fix: render the hero MP4 itself, not only after the playing event */
+.shirts{position:relative;isolation:isolate;overflow:visible}
+.shirts .shirt-fallback{z-index:1;opacity:1}
+.shirts video.sc{position:relative;z-index:2;display:block;width:100%;height:auto;aspect-ratio:1400/712;object-fit:contain;opacity:1!important;visibility:visible!important;background:transparent}
 .shirts.video-ready .shirt-fallback{opacity:0}
-@media(max-width:760px){.shirts{width:100%!important;max-width:100%!important;margin:0!important;aspect-ratio:1/1;min-height:0;height:auto;overflow:hidden}.shirts video.sc{object-fit:contain!important}}
+@media(prefers-reduced-motion:reduce){.shirts video.sc{opacity:1!important}}
 </style>
 </head>
-<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="lg"><path d="M192 361 L224 305 C242 274 272 259 312 259 L405 259 C430 259 446 241 462 208 L640 208 L602 277 C582 302 556 311 520 311 L432 311 C407 311 392 330 375 361 Z"/><path d="M371 367 L550 367 L510 437 C491 458 466 467 436 467 L340 467 C315 467 298 489 283 519 L101 519 L131 467 C151 433 181 415 221 415 L316 415 C341 415 356 396 371 367 Z"/></g></defs></svg>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="lg"><path d="M192 361 L224 305 C242 274 272 259 312 259 L405 259 C430 259 446 241 462 208 L640 208 L602 277 C582 302 556 311 520 311 L432 311 C407 311 392 330 375 361 Z"/><path d="M371 367 L550 367 L510 437 C491 458 466 467 436 467 L340 467 C315 467 298 489 283 519 L101 519 L131 467 C151 433 181 415 221 415 L316 415 C341 415 356 396 371 367 Z"/></g></defs></svg>
 <div class="mobile-head" aria-label="KITSU mobile navigation">
   <button class="mobile-menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
   <a class="mobile-brand" href="#home" aria-label="KITSU ESPORTS"><svg class="mk" viewBox="95 200 552 326"><use href="#lg"/></svg></a>
@@ -921,14 +925,17 @@ function shirtVideo(v){
   const stage=v.closest(".shirts");
   v.muted=true;v.defaultMuted=true;v.loop=true;v.autoplay=true;v.playsInline=true;v.preload="auto";
   ["muted","loop","autoplay","playsinline","webkit-playsinline"].forEach(a=>v.setAttribute(a,""));
+  // Always keep a real URL on the video element; do not convert the URL string to a Blob.
   if(!v.getAttribute("src"))v.src=VID;
-  const markReady=()=>{if(stage)stage.classList.add("video-ready")};
-  v.addEventListener("playing",markReady);
-  v.addEventListener("canplay",()=>{const p=v.play();if(p&&p.then)p.then(markReady).catch(()=>{});});
+  const ready=()=>{if(stage)stage.classList.add("video-ready")};
+  v.addEventListener("playing",ready);
   v.addEventListener("error",()=>{if(stage)stage.classList.remove("video-ready")});
-  const start=()=>{if(!v.isConnected)return;const p=v.play();if(p&&p.then)p.then(markReady).catch(()=>{});};
+  const start=()=>{if(!v.isConnected)return;const p=v.play();if(p&&p.then)p.then(ready).catch(()=>{});};
+  v.addEventListener("loadeddata",start,{once:true});
   v.load();
-  if(v.readyState>=2)start();else v.addEventListener("loadeddata",start,{once:true});
+  if(v.readyState>=2)start();
+  // If autoplay is blocked, the poster/fallback remains visible and playback retries on user input.
+  ["pointerdown","touchstart","click"].forEach(e=>document.addEventListener(e,()=>{if(v.paused)start()},{once:true,passive:true}));
   document.addEventListener("visibilitychange",()=>{if(!document.hidden&&v.isConnected&&v.paused)start()});
 }
 async function dl(kind,col,name){
