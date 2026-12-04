@@ -61,14 +61,63 @@
   ],
   "redirects": [
     {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.kitsuesports.space"
-        }
-      ],
-      "destination": "https://kitsuesports.space/:path*",
+      "source": "/hayson",
+      "destination": "/players/hayson",
+      "permanent": true
+    },
+    {
+      "source": "/hayson.html",
+      "destination": "/players/hayson",
+      "permanent": true
+    },
+    {
+      "source": "/tw1ntle",
+      "destination": "/players/tw1ntle",
+      "permanent": true
+    },
+    {
+      "source": "/tw1ntle.html",
+      "destination": "/players/tw1ntle",
+      "permanent": true
+    },
+    {
+      "source": "/shavrizy",
+      "destination": "/players/shavrizy",
+      "permanent": true
+    },
+    {
+      "source": "/shavrizy.html",
+      "destination": "/players/shavrizy",
+      "permanent": true
+    },
+    {
+      "source": "/famlikus",
+      "destination": "/players/famlikus",
+      "permanent": true
+    },
+    {
+      "source": "/famlikus.html",
+      "destination": "/players/famlikus",
+      "permanent": true
+    },
+    {
+      "source": "/yaderiya",
+      "destination": "/players/yaderiya",
+      "permanent": true
+    },
+    {
+      "source": "/yaderiya.html",
+      "destination": "/players/yaderiya",
+      "permanent": true
+    },
+    {
+      "source": "/morb1e",
+      "destination": "/players/morb1e",
+      "permanent": true
+    },
+    {
+      "source": "/morb1e.html",
+      "destination": "/players/morb1e",
       "permanent": true
     }
   ]
