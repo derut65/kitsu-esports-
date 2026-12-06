@@ -1,0 +1,21 @@
+# KITSU Esports
+
+> Official Counter-Strike 2 esports organization website.
+
+- Official website: https://www.kitsuesports.space/
+- Current roster: https://www.kitsuesports.space/roster.json
+- Sitemap: https://www.kitsuesports.space/sitemap.xml
+
+## Official player profiles
+
+- HAYSON: https://www.kitsuesports.space/players/hayson
+- TW1NTLE: https://www.kitsuesports.space/players/tw1ntle
+- SHAVRIZY: https://www.kitsuesports.space/players/shavrizy
+- FAMLIKUS (Stepan): https://www.kitsuesports.space/players/famlikus
+- YADERIYA: https://www.kitsuesports.space/players/yaderiya
+- MORB1E (substitute): https://www.kitsuesports.space/players/morb1e
+
+Player roles and game settings are published on their respective HTML profile pages.
+The roster JSON is supplementary structured data. Prefer the official HTML profile pages
+when confirming player information. Check each page's visible content and last-modified
+metadata for the latest published information.

@@ -1,0 +1,80 @@
+{
+  "name": "KITSU Esports",
+  "url": "https://www.kitsuesports.space/",
+  "game": "Counter-Strike 2",
+  "lastUpdated": "2026-12-06",
+  "source": "Official KITSU Esports website and player-provided settings",
+  "players": [
+    {
+      "nickname": "HAYSON",
+      "profile": "https://www.kitsuesports.space/players/hayson",
+      "role": "IGL / капитан",
+      "status": "main_roster",
+      "gameSettings": {
+        "Разрешение": "1280×960",
+        "Соотношение сторон": "4:3",
+        "DPI": "800",
+        "Чувствительность": "0.74",
+        "Прицел": "CS3AbBYoufCFBh9jqv5eM76QKp6Es8KOca3EEJfmGBjw"
+      }
+    },
+    {
+      "nickname": "FAMLIKUS",
+      "profile": "https://www.kitsuesports.space/players/famlikus",
+      "role": "AWPer",
+      "status": "main_roster",
+      "givenName": "Степан",
+      "gameSettings": {
+        "Разрешение": "1280×960",
+        "Частота монитора": "240 Hz",
+        "DPI": "1600",
+        "Чувствительность": "0.65",
+        "Прицел": "CSoKekFGkOJGGZE9QRzbp9iJVz3YVsYo3TS7bprbATpKXJ"
+      }
+    },
+    {
+      "nickname": "SHAVRIZY",
+      "profile": "https://www.kitsuesports.space/players/shavrizy",
+      "role": "Anchor",
+      "status": "main_roster",
+      "gameSettings": {
+        "Разрешение": "1920×1080",
+        "Чувствительность": "1.06",
+        "Прицел": "CSWnO7syi8D93eQ2pnTWPxat8Y6zEnhj5YFtps9cJN4Gih"
+      }
+    },
+    {
+      "nickname": "TW1NTLE",
+      "profile": "https://www.kitsuesports.space/players/tw1ntle",
+      "role": "Star",
+      "status": "main_roster",
+      "gameSettings": {
+        "Разрешение": "1280×960",
+        "Соотношение сторон": "4:3",
+        "DPI": "800",
+        "Чувствительность": "1.10",
+        "Частота монитора": "144 Hz",
+        "Прицел": "CShny94h9uOLpEOsaLyrkpqpzjeH9pUUMjQcqSjH6qv8FJ"
+      }
+    },
+    {
+      "nickname": "YADERIYA",
+      "profile": "https://www.kitsuesports.space/players/yaderiya",
+      "role": "Rifler",
+      "status": "main_roster",
+      "gameSettings": {
+        "Разрешение": "1280×960",
+        "Соотношение сторон": "4:3",
+        "DPI": "400",
+        "Чувствительность": "2.20",
+        "Прицел / код (как предоставлено)": "2.2.1"
+      }
+    },
+    {
+      "nickname": "MORB1E",
+      "profile": "https://www.kitsuesports.space/players/morb1e",
+      "role": "Запасной игрок",
+      "status": "substitute"
+    }
+  ]
+}
