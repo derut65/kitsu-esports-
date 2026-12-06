@@ -25,59 +25,73 @@
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;500;700&family=Onest:wght@500;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 [
- {
-  "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "@id": "https://kitsuesports.space/players/tw1ntle#profile",
-  "url": "https://kitsuesports.space/players/tw1ntle",
-  "name": "TW1NTLE (Костя) — звёздный игрок KITSU Esports | CS2",
-  "inLanguage": "ru",
-  "dateModified": "2026-12-04",
-  "isPartOf": {
-   "@id": "https://kitsuesports.space/#website"
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "@id": "https://kitsuesports.space/players/tw1ntle#profile",
+    "url": "https://kitsuesports.space/players/tw1ntle",
+    "name": "TW1NTLE (Костя) — звёздный игрок KITSU Esports | CS2",
+    "inLanguage": "ru",
+    "dateModified": "2026-12-06",
+    "isPartOf": {
+      "@id": "https://kitsuesports.space/#website"
+    },
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://kitsuesports.space/players/tw1ntle#person",
+      "name": "TW1NTLE",
+      "alternateName": [
+        "Tw1ntle",
+        "Костя"
+      ],
+      "jobTitle": "Star",
+      "description": "Стар-игрок KITSU Esports по Counter-Strike 2.",
+      "url": "https://kitsuesports.space/players/tw1ntle",
+      "memberOf": {
+        "@id": "https://kitsuesports.space/#organization"
+      },
+      "knowsAbout": [
+        "Counter-Strike 2",
+        "Esports",
+        "Star"
+      ],
+      "givenName": "Костя",
+      "subjectOf": {
+        "@type": "CreativeWork",
+        "name": "Игровые настройки TW1NTLE в Counter-Strike 2",
+        "inLanguage": "ru",
+        "dateModified": "2026-12-06",
+        "about": {
+          "@id": "https://kitsuesports.space/players/tw1ntle#person"
+        },
+        "text": "Разрешение: 1280×960; Соотношение сторон: 4:3; DPI: 800; Чувствительность: 1.10; Частота монитора: 144 Hz; Прицел: CShny94h9uOLpEOsaLyrkpqpzjeH9pUUMjQcqSjH6qv8FJ"
+      }
+    }
   },
-  "mainEntity": {
-   "@type": "Person",
-   "@id": "https://kitsuesports.space/players/tw1ntle#person",
-   "name": "TW1NTLE",
-   "alternateName": [
-    "Tw1ntle",
-    "Костя"
-   ],
-   "jobTitle": "Star",
-   "description": "Стар-игрок KITSU Esports по Counter-Strike 2.",
-   "url": "https://kitsuesports.space/players/tw1ntle",
-   "memberOf": {
-    "@id": "https://kitsuesports.space/#organization"
-   },
-   "knowsAbout": "Counter-Strike 2",
-   "givenName": "Костя"
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "KITSU Esports",
+        "item": "https://kitsuesports.space/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Команда",
+        "item": "https://kitsuesports.space/#team"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "TW1NTLE",
+        "item": "https://kitsuesports.space/players/tw1ntle"
+      }
+    ]
   }
- },
- {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-   {
-    "@type": "ListItem",
-    "position": 1,
-    "name": "KITSU Esports",
-    "item": "https://kitsuesports.space/"
-   },
-   {
-    "@type": "ListItem",
-    "position": 2,
-    "name": "Команда",
-    "item": "https://kitsuesports.space/#team"
-   },
-   {
-    "@type": "ListItem",
-    "position": 3,
-    "name": "TW1NTLE",
-    "item": "https://kitsuesports.space/players/tw1ntle"
-   }
-  ]
- }
 ]
 </script>
 <style>
@@ -106,6 +120,15 @@ p{max-width:560px;color:#d6d0bd;margin:0 0 16px}
 .roster a[aria-current]{background:var(--cream);color:#0a0a0a}
 a:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
 @media(max-width:800px){main{grid-template-columns:1fr;padding:20px 18px 56px;gap:20px}.art{order:-1}.art img{max-height:52vh;object-position:bottom center}h1{font-size:clamp(28px,11vw,56px)}.brand{width:38px}header nav a{margin-left:14px;font-size:11px;letter-spacing:.08em}dl{gap:8px 18px}.roster a{padding:9px 14px}}
+
+.settings{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.settings h2{font:600 13px Unbounded,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin:0 0 10px}
+.settings-note{font-size:13px;color:var(--mut);margin:0 0 16px}
+.settings-list{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin:0;padding:0}
+.settings-list .setting{display:grid;grid-template-columns:minmax(90px,auto) 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.settings-list dt{color:var(--mut);font-size:13px}
+.settings-list dd{font-weight:700;overflow-wrap:anywhere;font-size:13px}
+@media(max-width:520px){.settings-list{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -120,6 +143,11 @@ a:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
 <p>TW1NTLE (Костя) — звёздный игрок российской киберспортивной организации KITSU Esports по Counter-Strike 2. Стар-игрок берёт на себя ключевые дуэли и решающие моменты раунда.</p>
 <p lang="en">TW1NTLE (Kostya) is the star player of KITSU Esports, a Russian esports organization playing Counter-Strike 2. The star player takes the key duels and decisive moments of a round.</p>
 
+<section class="settings" aria-labelledby="settings-title">
+<h2 id="settings-title">Игровые настройки CS2</h2>
+<p class="settings-note">Настройки предоставлены игроком и могут изменяться.</p>
+<dl class="settings-list"><div class="setting"><dt>Разрешение</dt><dd>1280×960</dd></div><div class="setting"><dt>Соотношение сторон</dt><dd>4:3</dd></div><div class="setting"><dt>DPI</dt><dd>800</dd></div><div class="setting"><dt>Чувствительность</dt><dd>1.10</dd></div><div class="setting"><dt>Частота монитора</dt><dd>144 Hz</dd></div><div class="setting"><dt>Прицел</dt><dd>CShny94h9uOLpEOsaLyrkpqpzjeH9pUUMjQcqSjH6qv8FJ</dd></div></dl>
+</section>
 </article>
 <div class="art"><img src="/assets/agent.gif" alt="Игрок KITSU Esports TW1NTLE" width="629" height="597" loading="eager" decoding="async" fetchpriority="high"></div>
 <nav class="roster" aria-label="Состав KITSU Esports"><h2>Состав CS2</h2><ul><li><a href="/players/hayson">HAYSON</a></li><li><a href="/players/tw1ntle" aria-current="page">TW1NTLE</a></li><li><a href="/players/shavrizy">SHAVRIZY</a></li><li><a href="/players/famlikus">FAMLIKUS</a></li><li><a href="/players/yaderiya">YADERIYA</a></li><li><a href="/players/morb1e">MORB1E</a></li></ul></nav>
