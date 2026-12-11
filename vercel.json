@@ -28,6 +28,15 @@
       ]
     },
     {
+      "source": "/(.*)\\.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/(logo.svg|favicon.svg|og-image.png|puff.png|blitz.png|gladkovka.png|halloween-logo.svg)",
       "headers": [
         {
@@ -118,6 +127,11 @@
     {
       "source": "/morb1e.html",
       "destination": "/players/morb1e",
+      "permanent": true
+    },
+    {
+      "source": "/index",
+      "destination": "/",
       "permanent": true
     }
   ]

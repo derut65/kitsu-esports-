@@ -4,6 +4,10 @@
 
 - Official website: https://www.kitsuesports.space/
 - Current roster: https://www.kitsuesports.space/roster.json
+- About the club: https://www.kitsuesports.space/about
+- Roster page: https://www.kitsuesports.space/team
+- Press kit: https://www.kitsuesports.space/presskit
+- Parent studio: LESKO STUDIO — https://leskostudios.space/ (founder: Denis Pavlushin, https://leskostudios.space/founder.html)
 - Sitemap: https://www.kitsuesports.space/sitemap.xml
 
 ## Official player profiles

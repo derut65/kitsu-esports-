@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://www.kitsuesports.space/</loc><lastmod>2026-12-06</lastmod><priority>1.0</priority></url>
-<url><loc>https://www.kitsuesports.space/players/hayson</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-<url><loc>https://www.kitsuesports.space/players/tw1ntle</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-<url><loc>https://www.kitsuesports.space/players/shavrizy</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-<url><loc>https://www.kitsuesports.space/players/famlikus</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-<url><loc>https://www.kitsuesports.space/players/yaderiya</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-<url><loc>https://www.kitsuesports.space/players/morb1e</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.kitsuesports.space/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.kitsuesports.space/about</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.kitsuesports.space/team</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.kitsuesports.space/jersey</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.kitsuesports.space/news</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.kitsuesports.space/contacts</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.kitsuesports.space/presskit</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.kitsuesports.space/partners</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.kitsuesports.space/players/hayson</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.kitsuesports.space/players/tw1ntle</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.kitsuesports.space/players/shavrizy</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.kitsuesports.space/players/famlikus</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.kitsuesports.space/players/yaderiya</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.kitsuesports.space/players/morb1e</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>

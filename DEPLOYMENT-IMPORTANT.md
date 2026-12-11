@@ -31,3 +31,11 @@
 - `https://www.kitsuesports.space/assets/embedded-04-eeb1dbc29fc6.webp`
 
 Если после этого остаётся `ERR_TOO_MANY_REDIRECTS`, причина уже в настройке доменов/прокси вне `vercel.json`: проверь redirect rules в Vercel и Cloudflare.
+
+## Маршруты и пререндер (обновлено 11.12.2026)
+- Раздел сайта = отдельный URL: `/`, `/about`, `/team`, `/jersey`, `/news`, `/contacts`, `/presskit`, `/partners`, `/matches` (noindex, пока заглушка). Hash-ссылки `/#about` автоматически перенаправляются.
+- Каждая страница — готовый HTML (`index.html`, `about.html`, `team.html` …), созданный скриптом `scripts/prerender.py` из шаблона `index.html`.
+- **После любой правки текстов или JS в `index.html` запускай:** `pip install playwright && playwright install chromium && python3 scripts/prerender.py`, затем коммить все `*.html` в корне.
+- Когда на `/matches` появится реальный контент: убери `matches` из `NOINDEX` в `scripts/prerender.py`, добавь `/matches` в `sitemap.xml`.
+- Папка `scripts/` и `*.md` не деплоятся (`.vercelignore`).
+- Дубли (`hayson (4).html`, `embedded-*` в корне и т. п.) удалены. При заливке на GitHub удали эти файлы в репозитории вручную — загрузка архива сама ничего не удаляет.
